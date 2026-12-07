@@ -8,6 +8,60 @@
   <meta name="description" content="Engineering portfolio and security writeups of Fata Fatikhul Karim — creator of vroot (Rootless ARM64 OCI Engine &amp; Compute-Only Vulkan ICD), Application Security (OWASP Top 10), and Python/Node.js automation." />
 
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="canonical" href="https://fatakarim.github.io/" />
+
+  <!-- Structured Data (JSON-LD) for Search Engine Entity & Software Indexing -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://fatakarim.github.io/#person",
+        "name": "Fata Fatikhul Karim",
+        "url": "https://fatakarim.github.io/",
+        "image": "https://fatakarim.github.io/avatar.jpg",
+        "jobTitle": "Systems, Application Security & Backend Engineer",
+        "description": "Creator of vroot (Rootless ARM64 Linux OCI Engine & Compute-Only Vulkan ICD), Application Security Researcher (HackerOne @zeonmaltius), and Python 3 / Node.js automation engineer.",
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Universitas Jenderal Soedirman (UNSOED)"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Purbalingga",
+          "addressRegion": "Central Java",
+          "addressCountry": "ID"
+        },
+        "sameAs": [
+          "https://github.com/fatakarim",
+          "https://www.linkedin.com/in/fata-fatikhul-karim",
+          "https://hackerone.com/zeonmaltius"
+        ],
+        "knowsAbout": [
+          "ARM64 Systems Programming",
+          "Linux Container Engines",
+          "seccomp_unotify Sandboxing",
+          "Vulkan Compute ICD",
+          "Application Security (OWASP Top 10)",
+          "Python 3",
+          "Node.js",
+          "Model Context Protocol (MCP)"
+        ]
+      },
+      {
+        "@type": "SoftwareSourceCode",
+        "name": "vroot",
+        "codeRepository": "https://github.com/fatakarim/vroot",
+        "programmingLanguage": ["C", "ARM64 Assembly", "Python"],
+        "license": "https://www.mozilla.org/en-US/MPL/2.0/",
+        "version": "4.0.0",
+        "author": { "@id": "https://fatakarim.github.io/#person" },
+        "description": "Rootless ARM64 Linux OCI container engine for non-root Android and Linux featuring Zero-SIGSYS binary rewriting, SECCOMP_RET_USER_NOTIF --sandbox, Mini-CRIU v5, native C vwake Scale-to-Zero, and a 57 KB zero-libc Compute-Only Vulkan ICD."
+      }
+    ]
+  }
+  </script>
 
   <!-- Open Graph / LinkedIn & WhatsApp Preview Card (1200x630) -->
   <meta property="og:type" content="website" />

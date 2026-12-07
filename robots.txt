@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /banner.html
+
+Sitemap: https://fatakarim.github.io/sitemap.xml
