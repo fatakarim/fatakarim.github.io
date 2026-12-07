@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" width="100%" height="100%">
+  <style>
+    .bg { fill: #09090b; stroke: #27272a; stroke-width: 1.5; }
+    .node { fill: #121215; stroke: #3f3f46; stroke-width: 1.5; }
+    .guard { fill: #062419; stroke: #10b981; stroke-width: 1.5; }
+    .gpu { fill: #082032; stroke: #38bdf8; stroke-width: 1.5; }
+    .title { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 13px; font-weight: 700; fill: #fafafa; }
+    .sub { font-family: 'Fira Code', monospace; font-size: 10.5px; fill: #a1a1aa; }
+    .gsub { font-family: 'Fira Code', monospace; font-size: 10.5px; fill: #34d399; }
+    .bsub { font-family: 'Fira Code', monospace; font-size: 10.5px; fill: #7dd3fc; }
+    .arrow { stroke: #52525b; stroke-width: 1.5; fill: none; }
+  </style>
+  <rect class="bg" x="1" y="1" width="758" height="248" rx="10" />
+
+  <!-- Box 1: Guest ARM64 OCI Container -->
+  <rect class="node" x="20" y="34" width="196" height="182" rx="8" />
+  <text class="title" x="118" y="62" text-anchor="middle">ARM64 OCI Container</text>
+  <text class="sub" x="118" y="84" text-anchor="middle">Alpine / Debian / Go / AI</text>
+  <text class="sub" x="118" y="106" text-anchor="middle">Zero-SIGSYS svc #0 Rewriter</text>
+  <text class="sub" x="118" y="124" text-anchor="middle">4K/16K/64K ELF + OverlayFS</text>
+  <text class="sub" x="118" y="142" text-anchor="middle">vmeta v2 + Mini-CRIU v5</text>
+  <text class="bsub" x="118" y="166" text-anchor="middle">libvulkan_vroot.so (57 KB)</text>
+  <text class="bsub" x="118" y="182" text-anchor="middle">0 DT_NEEDED &#8226; 0 U symbols</text>
+  <text class="sub" x="118" y="202" text-anchor="middle">/dev/kgsl-3d0 = -EACCES</text>
+
+  <!-- Arrow 1 -->
+  <line class="arrow" x1="216" y1="88" x2="262" y2="88" />
+  <polygon points="262,84 270,88 262,92" fill="#52525b" />
+  <line class="arrow" x1="216" y1="176" x2="262" y2="176" />
+  <polygon points="262,172 270,176 262,180" fill="#38bdf8" />
+
+  <!-- Box 2A: Out-of-Process Sandbox Supervisor -->
+  <rect class="guard" x="272" y="22" width="248" height="114" rx="8" />
+  <text class="title" x="396" y="48" text-anchor="middle">SECCOMP_RET_USER_NOTIF</text>
+  <text class="gsub" x="396" y="70" text-anchor="middle">62 Hard-Denied Syscalls</text>
+  <text class="gsub" x="396" y="88" text-anchor="middle">O_NOFOLLOW + ADDFD (0 TOCTOU)</text>
+  <text class="gsub" x="396" y="106" text-anchor="middle">Loopback Isolation &#8226; --read-only</text>
+  <text class="sub" x="396" y="124" text-anchor="middle">110k ASan/UBSan Fuzz + 26 Red-Team</text>
+
+  <!-- Box 2B: Compute-Only Vulkan RPC v2 -->
+  <rect class="gpu" x="272" y="148" width="248" height="80" rx="8" />
+  <text class="title" x="396" y="172" text-anchor="middle">vgpud Vulkan Compute RPC v2</text>
+  <text class="bsub" x="396" y="192" text-anchor="middle">/run/vgpu.sock + SCM_RIGHTS</text>
+  <text class="bsub" x="396" y="210" text-anchor="middle">DMA-BUF / host-ptr Zero-Copy</text>
+
+  <!-- Arrows to Box 3 -->
+  <line class="arrow" x1="520" y1="79" x2="554" y2="79" />
+  <polygon points="554,75 562,79 554,83" fill="#52525b" />
+  <line class="arrow" x1="520" y1="188" x2="554" y2="188" />
+  <polygon points="554,184 562,188 554,192" fill="#38bdf8" />
+
+  <!-- Box 3A: Unrooted Host Kernel & vwake -->
+  <rect class="node" x="564" y="22" width="176" height="114" rx="8" />
+  <text class="title" x="652" y="48" text-anchor="middle">Non-Root Host OS</text>
+  <text class="sub" x="652" y="70" text-anchor="middle">Android 8–16 (Termux)</text>
+  <text class="sub" x="652" y="88" text-anchor="middle">ARM64 Linux 4K/16K/64K</text>
+  <text class="gsub" x="652" y="108" text-anchor="middle">vwake C Proxy (18 KB)</text>
+  <text class="sub" x="652" y="124" text-anchor="middle">~560 kB idle &#8226; 164ms wake</text>
+
+  <!-- Box 3B: Host GPU Drivers -->
+  <rect class="gpu" x="564" y="148" width="176" height="80" rx="8" />
+  <text class="title" x="652" y="172" text-anchor="middle">Host Vulkan Driver</text>
+  <text class="bsub" x="652" y="192" text-anchor="middle">Adreno Turnip / Mali</text>
+  <text class="sub" x="652" y="210" text-anchor="middle">llama.cpp &#8226; vk_saxpy</text>
+</svg>

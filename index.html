@@ -4,16 +4,16 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
-  <title>Fata Fatikhul Karim — Application Security &amp; Backend Automation Engineer</title>
-  <meta name="description" content="Engineering portfolio and security root-cause analysis writeups of Fata Fatikhul Karim — Application Security (OWASP Top 10) and Backend/Protocol Automation (Python 3, Node.js, MCP)." />
+  <title>Fata Fatikhul Karim — Systems, Application Security &amp; Backend Engineer</title>
+  <meta name="description" content="Engineering portfolio and security writeups of Fata Fatikhul Karim — creator of vroot (Rootless ARM64 OCI Engine &amp; Compute-Only Vulkan ICD), Application Security (OWASP Top 10), and Python/Node.js automation." />
 
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 
   <!-- Open Graph / LinkedIn & WhatsApp Preview Card (1200x630) -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://fatakarim.github.io/" />
-  <meta property="og:title" content="Fata Fatikhul Karim — Application Security &amp; Backend Automation Engineer" />
-  <meta property="og:description" content="Engineering case studies, vulnerability Root-Cause Analysis (RCA), and Python/Node.js security automation tooling." />
+  <meta property="og:title" content="Fata Fatikhul Karim — Systems, Application Security &amp; Backend Engineer" />
+  <meta property="og:description" content="Creator of vroot (Rootless ARM64 OCI Engine &amp; Zero-Libc Vulkan ICD), vulnerability Root-Cause Analysis (RCA), and Python/Node.js security tooling." />
   <meta property="og:image" content="https://fatakarim.github.io/og-preview.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://fatakarim.github.io/og-preview.png" />
@@ -59,14 +59,14 @@
     <section class="hero" id="home">
       <div class="container hero-grid">
         <div class="hero-text">
-          <p class="eyebrow" data-i18n="hero_eyebrow">APPLICATION SECURITY &amp; BACKEND AUTOMATION ENGINEER</p>
+          <p class="eyebrow" data-i18n="hero_eyebrow">SYSTEMS, APPLICATION SECURITY &amp; BACKEND ENGINEER</p>
 
           <h1 class="hero-title" data-i18n="hero_headline">
-            Engineering resilient backend systems, protocol guardrails, and actionable security audits.
+            Engineering rootless ARM64 container runtimes, hardened sandboxes, and actionable security audits.
           </h1>
 
           <p class="hero-description" data-i18n="hero_desc">
-            I build deterministic developer and security tooling in <strong>Python 3</strong> and <strong>Node.js</strong>—spanning Model Context Protocol (MCP) bridges, passive OSINT &amp; API boundary scanners, and event-driven automation—while conducting authorized web application security assessments focused on <strong>Broken Access Control (IDOR)</strong>, <strong>Business-Logic Flaws</strong>, and <strong>Server-Side Schema Hardening</strong>.
+            I build low-level Linux/ARM64 infrastructure in <strong>C &amp; ARM64 Assembly</strong>—anchored by <strong><a href="https://github.com/fatakarim/vroot" target="_blank" rel="noopener" style="color:var(--accent-green);">vroot v4.0.0</a></strong> (rootless OCI engine, <code>seccomp_unotify</code> sandbox, Mini-CRIU v5, and zero-libc Vulkan Compute ICD)—alongside deterministic security &amp; protocol tooling in <strong>Python 3</strong> and <strong>Node.js</strong> and authorized <strong>OWASP Top 10</strong> application security assessments.
           </p>
 
           <div class="hero-cta">
@@ -100,19 +100,19 @@
             <dl class="spec-list">
               <div class="spec-row">
                 <dt>Core Languages</dt>
-                <dd>Python 3, JavaScript (Node.js), Bash</dd>
+                <dd>C, ARM64 Assembly, Python 3, Node.js, Bash</dd>
               </div>
               <div class="spec-row">
-                <dt>AppSec Focus</dt>
-                <dd>OWASP Top 10, Access Control, Input Bounds, API Hardening</dd>
+                <dt>Systems &amp; AppSec</dt>
+                <dd>Linux Seccomp, ELF/OverlayFS, Vulkan Compute, OWASP Top 10</dd>
               </div>
               <div class="spec-row">
                 <dt>Protocols &amp; Infra</dt>
-                <dd>JSON-RPC 2.0 (MCP), Android ADB, Chrome CDP, Linux, Git</dd>
+                <dd>OCI / Docker API, DMA-BUF, MCP (JSON-RPC), ADB, CDP, QEMU CI</dd>
               </div>
               <div class="spec-row">
                 <dt>Track Record</dt>
-                <dd>8 Findings (7 Vulnerabilities, 1 Info — Authorized Express.js Audit)</dd>
+                <dd>vroot v4.0.0 (110k ASan/UBSan Fuzz) &bull; 8 Authorized Audit Findings</dd>
               </div>
               <div class="spec-row">
                 <dt>Verification</dt>
@@ -141,6 +141,37 @@
         </div>
 
         <div class="case-studies-stack">
+          <!-- Case Study 0 (Flagship): vroot v4.0.0 Rootless ARM64 OCI Engine & Zero-Libc Vulkan ICD -->
+          <article class="case-study-card">
+            <div class="case-study-content">
+              <div class="case-study-header">
+                <span class="case-domain">Flagship Systems Runtime &bull; C, ARM64 Assembly, Linux Seccomp, Vulkan &amp; Python 3</span>
+                <a href="https://github.com/fatakarim/vroot" target="_blank" rel="noopener" class="repo-link">
+                  View Source &amp; v4.0.0 Release ↗
+                </a>
+              </div>
+              <h3 class="case-title">vroot v4.0.0 — Rootless ARM64 Linux OCI Engine &amp; Compute-Only Vulkan ICD</h3>
+              <p class="case-desc" data-i18n="proj0_desc">
+                <strong>Problem:</strong> Running real ARM64 Linux OCI containers (<code>postgres</code>, <code>nginx</code>, <code>debian</code>, <code>llama.cpp</code>) on unrooted Android phones without Linux namespaces traditionally relies on <code>ptrace</code> (PRoot, ~384–673 &micro;s per syscall) and cannot isolate host loopback/filesystem access or run GPU compute safely without exposing raw kernel GPU drivers.<br/><br/>
+                <strong>Engineering Architecture:</strong> Authored a ~13k LOC modular C + ARM64 assembly userspace ELF loader (<code>4K</code>/<code>16K</code>/<code>64K</code> page-aligned), Zero-SIGSYS <code>svc #0</code> binary rewriter (<code>7.79 &micro;s</code> pinned <code>newfstatat</code>, <code>1.13&times;</code> native), Userspace OverlayFS + <code>vmeta v2</code>, out-of-process <code>SECCOMP_RET_USER_NOTIF</code> <code>--sandbox</code> (62 hard-denied syscalls, <code>O_NOFOLLOW</code> + <code>ADDFD</code>, loopback isolation, <code>--read-only</code>, <code>--pids-limit</code>), Mini-CRIU v5 + <code>18 KB</code> native C <code>vwake</code> Scale-to-Zero proxy (<code>~560 kB</code> idle RSS, <code>164 ms</code> wake), and a <code>57 KB</code> zero-libc (<code>0 DT_NEEDED</code>, <code>0 U</code>) Compute-Only Khronos Vulkan ICD (<code>libvulkan_vroot.so</code>) with true zero-copy <code>DMA-BUF</code> / <code>VK_EXT_external_memory_host</code> over <code>/run/vgpu.sock</code> while keeping <code>/dev/kgsl-3d0</code> blocked (<code>-EACCES</code>).
+              </p>
+              <div class="project-meta-box">
+                <strong>CI, Fuzzing &amp; Hardware Verification:</strong> Gated by <strong>110,000 ASan+UBSan fuzz cases</strong> (50k cBPF + 30k ELF + 30k sandbox), <strong>26 Red-Team sandbox vectors</strong>, live headless <strong>QEMU 4-kernel matrix</strong> (<code>16 KiB 6.12</code>, <code>64 KiB 6.8</code>, <code>5.4</code>, <code>4.19</code>), and verified physically on <strong>3 unrooted Android ARM64 phones</strong> (Snapdragon Adreno 610 <code>DMA-BUF</code> zero-copy + MediaTek Mali-G52 MC2 Vulkan 1.1) plus end-to-end stock Alpine <code>llama.cpp-vulkan</code> inference inside <code>--sandbox --gpu</code>.
+              </div>
+              <div class="project-tags">
+                <span>C / ARM64 ASM</span>
+                <span>SECCOMP_RET_USER_NOTIF</span>
+                <span>Zero-Libc Vulkan ICD</span>
+                <span>DMA-BUF Zero-Copy</span>
+                <span>Mini-CRIU v5 &amp; vwake</span>
+                <span>110k ASan/UBSan Fuzz</span>
+              </div>
+            </div>
+            <div class="case-study-visual">
+              <img src="arch-vroot.svg" alt="vroot v4.0.0 architecture showing ARM64 OCI container, Zero-SIGSYS binary rewriter, SECCOMP_RET_USER_NOTIF supervisor, and 57 KB zero-libc Compute-Only Vulkan ICD over DMA-BUF" loading="lazy" />
+            </div>
+          </article>
+
           <!-- Case Study 1: Recon & AppSec Audit Suite v3.0 (With Visual 15s CLI Execution Proof!) -->
           <article class="case-study-card">
             <div class="case-study-content">
@@ -297,14 +328,22 @@
           <p class="eyebrow" data-i18n="skills_tag">VERIFIED TECHNICAL DEPTH</p>
           <h2 class="section-title" data-i18n="skills_title">Core Engineering &amp; Security Stack</h2>
           <p class="section-subtitle" data-i18n="skills_subtitle">
-            Focused strictly on the four technical domains I build with daily and can debug under live code review.
+            Focused strictly on the core systems and security domains I build with daily and can debug under live code review.
           </p>
         </div>
 
         <div class="skills-grid">
           <div class="skill-card skill-card-sec">
             <div class="skill-top">
-              <span class="skill-name">1. Web Application Security (OWASP Top 10)</span>
+              <span class="skill-name">1. Systems Programming &amp; Linux Internals (C / ARM64)</span>
+              <span class="skill-badge badge-sec">Systems</span>
+            </div>
+            <p class="skill-detail">ARM64 ELF loading (<code>4K</code>/<code>16K</code>/<code>64K</code>), <code>svc #0</code> binary rewriting, <code>SECCOMP_RET_USER_NOTIF</code> / <code>ADDFD</code> / cBPF, userspace OverlayFS, Mini-CRIU (<code>rt_sigreturn</code>), freestanding <code>-nostdlib</code> Vulkan Compute ICDs, <code>DMA-BUF</code>, and ASan/UBSan fuzzing.</p>
+          </div>
+
+          <div class="skill-card skill-card-sec">
+            <div class="skill-top">
+              <span class="skill-name">2. Web Application Security (OWASP Top 10)</span>
               <span class="skill-badge badge-sec">AppSec</span>
             </div>
             <p class="skill-detail">Broken Access Control (IDOR), Business-Logic &amp; Numeric Domain Validation, HTTP Security Headers (CSP, HSTS, XFO), CORS &amp; Cookie Attribute Auditing, Burp Suite, Nuclei, Subfinder.</p>
@@ -312,26 +351,18 @@
 
           <div class="skill-card">
             <div class="skill-top">
-              <span class="skill-name">2. Python 3 (Security &amp; CLI Engineering)</span>
+              <span class="skill-name">3. Python 3 (OCI Runtime, Security &amp; CLI Engineering)</span>
               <span class="skill-badge">Python 3</span>
             </div>
-            <p class="skill-detail">Standard-library HTTP/SSL probing (<code>urllib</code>, <code>ssl</code>, <code>socket</code>), multi-threaded concurrency (<code>concurrent.futures</code>), Passive OSINT API integration, and automated unit testing (<code>unittest</code>).</p>
+            <p class="skill-detail">Zero-dependency OCI registry/layer engines (SHA-256 verification, Basic/Bearer auth), Docker Engine API v1.47 daemons, HTTP/SSL probing (<code>urllib</code>, <code>ssl</code>, <code>socket</code>), multi-threaded concurrency, and <code>unittest</code>.</p>
           </div>
 
           <div class="skill-card">
             <div class="skill-top">
-              <span class="skill-name">3. Node.js &amp; JavaScript (Backend &amp; Tooling)</span>
-              <span class="skill-badge">Node.js</span>
+              <span class="skill-name">4. Node.js, Protocols &amp; CI/CD Tooling</span>
+              <span class="skill-badge">Node / MCP</span>
             </div>
-            <p class="skill-detail">JSON-RPC 2.0 <code>stdio</code> servers, Express.js REST APIs, parameterized subprocess execution (<code>child_process.execFile</code>), schema validation (<code>Zod</code>), and event-driven workers.</p>
-          </div>
-
-          <div class="skill-card">
-            <div class="skill-top">
-              <span class="skill-name">4. Automation Protocols &amp; Linux Environment</span>
-              <span class="skill-badge">Protocols</span>
-            </div>
-            <p class="skill-detail">Model Context Protocol (MCP), Android Debug Bridge (ADB &amp; <code>uiautomator</code> XML Accessibility Tree), Chrome DevTools Protocol (CDP), Linux CLI, Git, and Semantic HTML5/CSS3.</p>
+            <p class="skill-detail">JSON-RPC 2.0 <code>stdio</code> Model Context Protocol (MCP) servers, Express.js + <code>Zod</code> hardening, parameterized <code>execFile</code>, Android ADB &amp; Chromium CDP automation, Android NDK &amp; QEMU GitHub Actions CI.</p>
           </div>
         </div>
       </div>
@@ -458,17 +489,18 @@
             <div class="timeline-card">
               <div class="timeline-header">
                 <div>
-                  <span class="timeline-role" data-i18n="exp2_role">Open-Source Security &amp; Automation Developer</span>
+                  <span class="timeline-role" data-i18n="exp2_role">Open-Source Systems &amp; Security Developer</span>
                   <h3 class="timeline-org">GitHub (<a href="https://github.com/fatakarim" target="_blank" rel="noopener" style="color:inherit;">github.com/fatakarim</a>)</h3>
                 </div>
                 <span class="timeline-date">Jun 2026 – Present</span>
               </div>
               <p class="timeline-desc" data-i18n="exp2_desc">
-                Maintaining <strong>4 public repositories</strong> backed by <strong>18 automated unit tests passing in GitHub Actions CI</strong>:
-                (1) <a href="https://github.com/fatakarim/fata-termux-toolkit" target="_blank" rel="noopener" style="color:var(--accent-green);">fata-termux-toolkit</a> — zero-dependency Python 3 security auditing CLI &amp; Composite GitHub Action (<code>action.yml</code>) verified by 6 Python <code>unittest</code> cases and 4 Node.js <code>SOLVER-01..08</code> remediation tests;
-                (2) <a href="https://github.com/fatakarim/android-browser-mcp" target="_blank" rel="noopener" style="color:var(--accent-green);">android-browser-mcp</a> — 44 JSON-RPC 2.0 <code>stdio</code> MCP automation tools with parameterized <code>execFile</code>, <code>PACKAGE_REGEX</code>, and read-only diagnostic shell guardrails verified by 5 unit tests;
-                (3) <a href="https://github.com/fatakarim/jarvis-whatsapp-ai" target="_blank" rel="noopener" style="color:var(--accent-green);">jarvis-whatsapp-ai</a> — personal WhatsApp AI triage prototype verified by 3 unit tests with <code>.env</code> secret isolation; and
-                (4) <a href="https://github.com/fatakarim/fatakarim.github.io" target="_blank" rel="noopener" style="color:var(--accent-green);">fatakarim.github.io</a> — engineering case studies, standalone RCA writeups, Interactive AppSec Remediation Sandbox, and client-side DoH DNS posture analyzer.
+                Maintaining <strong>5 public repositories</strong> backed by automated GitHub Actions CI, <strong>110,000 ASan+UBSan fuzz cases</strong>, <strong>26 Red-Team sandbox vectors</strong>, and <strong>18 AppSec/MCP unit tests</strong>:
+                (1) <a href="https://github.com/fatakarim/vroot" target="_blank" rel="noopener" style="color:var(--accent-green);">vroot (v4.0.0)</a> — rootless ARM64 Linux OCI engine in C/ASM/Python with Zero-SIGSYS rewriting, <code>SECCOMP_RET_USER_NOTIF</code> <code>--sandbox</code>, Mini-CRIU v5, <code>18 KB</code> C <code>vwake</code>, and <code>57 KB</code> zero-libc Vulkan Compute ICD (<code>DMA-BUF</code> zero-copy);
+                (2) <a href="https://github.com/fatakarim/fata-termux-toolkit" target="_blank" rel="noopener" style="color:var(--accent-green);">fata-termux-toolkit</a> — zero-dependency Python 3 security auditing CLI &amp; Composite GitHub Action (<code>action.yml</code>);
+                (3) <a href="https://github.com/fatakarim/android-browser-mcp" target="_blank" rel="noopener" style="color:var(--accent-green);">android-browser-mcp</a> — 44 JSON-RPC 2.0 <code>stdio</code> MCP automation tools with parameterized <code>execFile</code> and <code>PACKAGE_REGEX</code> guardrails;
+                (4) <a href="https://github.com/fatakarim/jarvis-whatsapp-ai" target="_blank" rel="noopener" style="color:var(--accent-green);">jarvis-whatsapp-ai</a> — personal WhatsApp AI triage prototype with <code>.env</code> secret isolation; and
+                (5) <a href="https://github.com/fatakarim/fatakarim.github.io" target="_blank" rel="noopener" style="color:var(--accent-green);">fatakarim.github.io</a> — engineering case studies, standalone RCA writeups, Interactive AppSec Remediation Sandbox, and client-side DoH DNS posture analyzer.
               </p>
             </div>
           </div>
