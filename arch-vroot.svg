@@ -21,7 +21,7 @@
   <text class="sub" x="118" y="142" text-anchor="middle">vmeta v2 + Mini-CRIU v5</text>
   <text class="bsub" x="118" y="166" text-anchor="middle">libvulkan_vroot.so (57 KB)</text>
   <text class="bsub" x="118" y="182" text-anchor="middle">0 DT_NEEDED &#8226; 0 U symbols</text>
-  <text class="sub" x="118" y="202" text-anchor="middle">/dev/kgsl-3d0 = -EACCES</text>
+  <text class="sub" x="118" y="202" text-anchor="middle">/dev/kgsl &amp; mali0 = -EACCES</text>
 
   <!-- Arrow 1 -->
   <line class="arrow" x1="216" y1="88" x2="262" y2="88" />
@@ -32,16 +32,16 @@
   <!-- Box 2A: Out-of-Process Sandbox Supervisor -->
   <rect class="guard" x="272" y="22" width="248" height="114" rx="8" />
   <text class="title" x="396" y="48" text-anchor="middle">SECCOMP_RET_USER_NOTIF</text>
-  <text class="gsub" x="396" y="70" text-anchor="middle">62 Hard-Denied Syscalls</text>
+  <text class="gsub" x="396" y="70" text-anchor="middle">AARCH64 Guard + 62 Denies</text>
   <text class="gsub" x="396" y="88" text-anchor="middle">O_NOFOLLOW + ADDFD (0 TOCTOU)</text>
   <text class="gsub" x="396" y="106" text-anchor="middle">Loopback Isolation &#8226; --read-only</text>
-  <text class="sub" x="396" y="124" text-anchor="middle">110k ASan/UBSan Fuzz + 26 Red-Team</text>
+  <text class="sub" x="396" y="124" text-anchor="middle">110k ASan/UBSan + 39 Sec Tests</text>
 
   <!-- Box 2B: Compute-Only Vulkan RPC v2 -->
   <rect class="gpu" x="272" y="148" width="248" height="80" rx="8" />
   <text class="title" x="396" y="172" text-anchor="middle">vgpud Vulkan Compute RPC v2</text>
-  <text class="bsub" x="396" y="192" text-anchor="middle">/run/vgpu.sock + SCM_RIGHTS</text>
-  <text class="bsub" x="396" y="210" text-anchor="middle">DMA-BUF / host-ptr Zero-Copy</text>
+  <text class="bsub" x="396" y="192" text-anchor="middle">Per-Container Token + VRAM Cap</text>
+  <text class="bsub" x="396" y="210" text-anchor="middle">DMA-BUF Zero-Copy (Adreno/Mali)</text>
 
   <!-- Arrows to Box 3 -->
   <line class="arrow" x1="520" y1="79" x2="554" y2="79" />
@@ -55,11 +55,11 @@
   <text class="sub" x="652" y="70" text-anchor="middle">Android 8–16 (Termux)</text>
   <text class="sub" x="652" y="88" text-anchor="middle">ARM64 Linux 4K/16K/64K</text>
   <text class="gsub" x="652" y="108" text-anchor="middle">vwake C Proxy (18 KB)</text>
-  <text class="sub" x="652" y="124" text-anchor="middle">~560 kB idle &#8226; 164ms wake</text>
+  <text class="sub" x="652" y="124" text-anchor="middle">564 kB idle &#8226; 0 B guest RAM</text>
 
   <!-- Box 3B: Host GPU Drivers -->
   <rect class="gpu" x="564" y="148" width="176" height="80" rx="8" />
   <text class="title" x="652" y="172" text-anchor="middle">Host Vulkan Driver</text>
-  <text class="bsub" x="652" y="192" text-anchor="middle">Adreno Turnip / Mali</text>
-  <text class="sub" x="652" y="210" text-anchor="middle">llama.cpp &#8226; vk_saxpy</text>
+  <text class="bsub" x="652" y="192" text-anchor="middle">Turnip 4.0 / Mali 7.25 GF/s</text>
+  <text class="sub" x="652" y="210" text-anchor="middle">5 Phones (4.14–6.12) &#8226; SLSA</text>
 </svg>

@@ -56,9 +56,9 @@
         "codeRepository": "https://github.com/fatakarim/vroot",
         "programmingLanguage": ["C", "ARM64 Assembly", "Python"],
         "license": "https://www.mozilla.org/en-US/MPL/2.0/",
-        "version": "4.0.0",
+        "version": "4.0.2",
         "author": { "@id": "https://fatakarim.github.io/#person" },
-        "description": "Rootless ARM64 Linux OCI container engine for non-root Android and Linux featuring Zero-SIGSYS binary rewriting, SECCOMP_RET_USER_NOTIF --sandbox, Mini-CRIU v5, native C vwake Scale-to-Zero, and a 57 KB zero-libc Compute-Only Vulkan ICD."
+        "description": "Rootless ARM64 Linux OCI container engine for non-root Android and Linux featuring Zero-SIGSYS binary rewriting, hardened SECCOMP_RET_USER_NOTIF --sandbox, Mini-CRIU v5, native C vwake Scale-to-Zero, and a 57 KB zero-libc Compute-Only Vulkan ICD verified across 5 physical Android devices (kernels 4.14–6.12)."
       }
     ]
   }
@@ -121,7 +121,7 @@
           </h1>
 
           <p class="hero-description" data-i18n="hero_desc">
-            I build low-level Linux/ARM64 infrastructure in <strong>C &amp; ARM64 Assembly</strong>—anchored by <strong><a href="https://github.com/fatakarim/vroot" target="_blank" rel="noopener" style="color:var(--accent-green);">vroot v4.0.0</a></strong> (rootless OCI engine, <code>seccomp_unotify</code> sandbox, Mini-CRIU v5, and zero-libc Vulkan Compute ICD)—alongside deterministic security &amp; protocol tooling in <strong>Python 3</strong> and <strong>Node.js</strong> and authorized <strong>OWASP Top 10</strong> application security assessments.
+            I build low-level Linux/ARM64 infrastructure in <strong>C &amp; ARM64 Assembly</strong>—anchored by <strong><a href="https://github.com/fatakarim/vroot" target="_blank" rel="noopener" style="color:var(--accent-green);">vroot v4.0.2</a></strong> (rootless OCI engine, <code>seccomp_unotify</code> sandbox, Mini-CRIU v5, and zero-libc Vulkan Compute ICD)—alongside deterministic security &amp; protocol tooling in <strong>Python 3</strong> and <strong>Node.js</strong> and authorized <strong>OWASP Top 10</strong> application security assessments.
           </p>
 
           <div class="hero-cta">
@@ -167,7 +167,7 @@
               </div>
               <div class="spec-row">
                 <dt>Track Record</dt>
-                <dd>vroot v4.0.0 (110k ASan/UBSan Fuzz) &bull; 8 Authorized Audit Findings</dd>
+                <dd>vroot v4.0.2 (5 Phones, 110k Fuzz, SLSA) &bull; 8 Authorized Audit Findings</dd>
               </div>
               <div class="spec-row">
                 <dt>Verification</dt>
@@ -196,34 +196,34 @@
         </div>
 
         <div class="case-studies-stack">
-          <!-- Case Study 0 (Flagship): vroot v4.0.0 Rootless ARM64 OCI Engine & Zero-Libc Vulkan ICD -->
+          <!-- Case Study 0 (Flagship): vroot v4.0.2 Rootless ARM64 OCI Engine & Zero-Libc Vulkan ICD -->
           <article class="case-study-card">
             <div class="case-study-content">
               <div class="case-study-header">
                 <span class="case-domain">Flagship Systems Runtime &bull; C, ARM64 Assembly, Linux Seccomp, Vulkan &amp; Python 3</span>
                 <a href="https://github.com/fatakarim/vroot" target="_blank" rel="noopener" class="repo-link">
-                  View Source &amp; v4.0.0 Release ↗
+                  View Source &amp; v4.0.2 Release ↗
                 </a>
               </div>
-              <h3 class="case-title">vroot v4.0.0 — Rootless ARM64 Linux OCI Engine &amp; Compute-Only Vulkan ICD</h3>
+              <h3 class="case-title">vroot v4.0.2 — Rootless ARM64 Linux OCI Engine &amp; Compute-Only Vulkan ICD</h3>
               <p class="case-desc" data-i18n="proj0_desc">
                 <strong>Problem:</strong> Running real ARM64 Linux OCI containers (<code>postgres</code>, <code>nginx</code>, <code>debian</code>, <code>llama.cpp</code>) on unrooted Android phones without Linux namespaces traditionally relies on <code>ptrace</code> (PRoot, ~384–673 &micro;s per syscall) and cannot isolate host loopback/filesystem access or run GPU compute safely without exposing raw kernel GPU drivers.<br/><br/>
-                <strong>Engineering Architecture:</strong> Authored a ~13k LOC modular C + ARM64 assembly userspace ELF loader (<code>4K</code>/<code>16K</code>/<code>64K</code> page-aligned), Zero-SIGSYS <code>svc #0</code> binary rewriter (<code>7.79 &micro;s</code> pinned <code>newfstatat</code>, <code>1.13&times;</code> native), Userspace OverlayFS + <code>vmeta v2</code>, out-of-process <code>SECCOMP_RET_USER_NOTIF</code> <code>--sandbox</code> (62 hard-denied syscalls, <code>O_NOFOLLOW</code> + <code>ADDFD</code>, loopback isolation, <code>--read-only</code>, <code>--pids-limit</code>), Mini-CRIU v5 + <code>18 KB</code> native C <code>vwake</code> Scale-to-Zero proxy (<code>~560 kB</code> idle RSS, <code>164 ms</code> wake), and a <code>57 KB</code> zero-libc (<code>0 DT_NEEDED</code>, <code>0 U</code>) Compute-Only Khronos Vulkan ICD (<code>libvulkan_vroot.so</code>) with true zero-copy <code>DMA-BUF</code> / <code>VK_EXT_external_memory_host</code> over <code>/run/vgpu.sock</code> while keeping <code>/dev/kgsl-3d0</code> blocked (<code>-EACCES</code>).
+                <strong>Engineering Architecture:</strong> Authored a ~13k LOC modular C + ARM64 assembly userspace ELF loader (<code>4K</code>/<code>16K</code>/<code>64K</code> page-aligned), Zero-SIGSYS <code>svc #0</code> binary rewriter (<code>7.79 &micro;s</code> pinned <code>newfstatat</code>, <code>1.13&times;</code> native), Userspace OverlayFS + <code>vmeta v2</code>, out-of-process <code>SECCOMP_RET_USER_NOTIF</code> <code>--sandbox</code> (<code>AUDIT_ARCH_AARCH64</code> guard, 62 hard-denied syscalls, <code>O_NOFOLLOW</code> + <code>ADDFD</code>, loopback isolation, <code>--read-only</code>, <code>--pids-limit</code>, hardened OCI/checkpoint extraction, <code>image@sha256:</code> digest verification), Mini-CRIU v5 + <code>18 KB</code> native C <code>vwake</code> Scale-to-Zero proxy (<code>564 kB</code> private anon idle, <code>0 B</code> container RAM, <code>79.3 ms</code> warm OpenAI <code>/v1/completions</code>), and a <code>57 KB</code> zero-libc (<code>0 DT_NEEDED</code>, <code>0 U</code>) Compute-Only Khronos Vulkan ICD (<code>libvulkan_vroot.so</code>) with per-container <code>0600</code> sockets, constant-time 32-byte tokens, VRAM/fence caps, and true zero-copy <code>DMA-BUF</code> while keeping raw GPU device nodes (<code>/dev/kgsl-3d0</code>, <code>/dev/mali0</code>) blocked (<code>-EACCES</code>).
               </p>
               <div class="project-meta-box">
-                <strong>CI, Fuzzing &amp; Hardware Verification:</strong> Gated by <strong>110,000 ASan+UBSan fuzz cases</strong> (50k cBPF + 30k ELF + 30k sandbox), <strong>26 Red-Team sandbox vectors</strong>, live headless <strong>QEMU 4-kernel matrix</strong> (<code>16 KiB 6.12</code>, <code>64 KiB 6.8</code>, <code>5.4</code>, <code>4.19</code>), and verified physically on <strong>3 unrooted Android ARM64 phones</strong> (Snapdragon Adreno 610 <code>DMA-BUF</code> zero-copy + MediaTek Mali-G52 MC2 Vulkan 1.1) plus end-to-end stock Alpine <code>llama.cpp-vulkan</code> inference inside <code>--sandbox --gpu</code>.
+                <strong>CI, Fuzzing, SLSA &amp; Hardware Verification:</strong> Gated by <strong>110,000 ASan+UBSan fuzz cases</strong> (50k cBPF + 30k ELF + 30k sandbox), <strong>39 security &amp; extraction regression tests</strong> (26 Red-Team sandbox vectors + 13 v4.0.1/v4.0.2 hardening tests), <strong>SLSA build provenance attestation</strong> (<code>gh attestation verify</code>), GitHub Private Vulnerability Reporting, live headless <strong>QEMU 4-kernel matrix</strong> (<code>16 KiB 6.12</code>, <code>64 KiB 6.8</code>, <code>5.4</code>, <code>4.19</code>), and verified physically on <strong>5 unrooted Android ARM64 devices across 5 kernel generations (<code>4.14–6.12</code>) &amp; 3 GPU families</strong> — including true zero-copy <code>DMA-BUF</code> on both Snapdragon Adreno 610 Turnip (<code>4.0 GFLOP/s</code>) and proprietary ARM Mali-G57 MC2 (<code>7.25 GFLOP/s</code>, Vulkan 1.3.303, Android 16 Linux <code>6.12.58</code>) plus live Pocket AI Scale-to-Zero inside Alpine <code>--sandbox</code>.
               </div>
               <div class="project-tags">
                 <span>C / ARM64 ASM</span>
                 <span>SECCOMP_RET_USER_NOTIF</span>
                 <span>Zero-Libc Vulkan ICD</span>
-                <span>DMA-BUF Zero-Copy</span>
-                <span>Mini-CRIU v5 &amp; vwake</span>
-                <span>110k ASan/UBSan Fuzz</span>
+                <span>DMA-BUF (Adreno + Mali)</span>
+                <span>SLSA Provenance</span>
+                <span>110k Fuzz + 39 Sec Tests</span>
               </div>
             </div>
             <div class="case-study-visual">
-              <img src="arch-vroot.svg" alt="vroot v4.0.0 architecture showing ARM64 OCI container, Zero-SIGSYS binary rewriter, SECCOMP_RET_USER_NOTIF supervisor, and 57 KB zero-libc Compute-Only Vulkan ICD over DMA-BUF" loading="lazy" />
+              <img src="arch-vroot.svg" alt="vroot v4.0.2 architecture showing ARM64 OCI container, Zero-SIGSYS binary rewriter, SECCOMP_RET_USER_NOTIF supervisor with AUDIT_ARCH_AARCH64 guard, and 57 KB zero-libc Compute-Only Vulkan ICD over DMA-BUF on Adreno and Mali" loading="lazy" />
             </div>
           </article>
 
@@ -550,8 +550,8 @@
                 <span class="timeline-date">Jun 2026 – Present</span>
               </div>
               <p class="timeline-desc" data-i18n="exp2_desc">
-                Maintaining <strong>5 public repositories</strong> backed by automated GitHub Actions CI, <strong>110,000 ASan+UBSan fuzz cases</strong>, <strong>26 Red-Team sandbox vectors</strong>, and <strong>18 AppSec/MCP unit tests</strong>:
-                (1) <a href="https://github.com/fatakarim/vroot" target="_blank" rel="noopener" style="color:var(--accent-green);">vroot (v4.0.0)</a> — rootless ARM64 Linux OCI engine in C/ASM/Python with Zero-SIGSYS rewriting, <code>SECCOMP_RET_USER_NOTIF</code> <code>--sandbox</code>, Mini-CRIU v5, <code>18 KB</code> C <code>vwake</code>, and <code>57 KB</code> zero-libc Vulkan Compute ICD (<code>DMA-BUF</code> zero-copy);
+                Maintaining <strong>5 public repositories</strong> backed by automated GitHub Actions CI, <strong>110,000 ASan+UBSan fuzz cases</strong>, <strong>39 security &amp; extraction tests</strong>, <strong>SLSA build provenance</strong>, and <strong>18 AppSec/MCP unit tests</strong>:
+                (1) <a href="https://github.com/fatakarim/vroot" target="_blank" rel="noopener" style="color:var(--accent-green);">vroot (v4.0.2)</a> — rootless ARM64 Linux OCI engine in C/ASM/Python with Zero-SIGSYS rewriting, hardened <code>SECCOMP_RET_USER_NOTIF</code> <code>--sandbox</code>, Mini-CRIU v5, <code>18 KB</code> C <code>vwake</code>, and <code>57 KB</code> zero-libc Vulkan Compute ICD (<code>DMA-BUF</code> zero-copy on Adreno &amp; Mali across 5 Android phones);
                 (2) <a href="https://github.com/fatakarim/fata-termux-toolkit" target="_blank" rel="noopener" style="color:var(--accent-green);">fata-termux-toolkit</a> — zero-dependency Python 3 security auditing CLI &amp; Composite GitHub Action (<code>action.yml</code>);
                 (3) <a href="https://github.com/fatakarim/android-browser-mcp" target="_blank" rel="noopener" style="color:var(--accent-green);">android-browser-mcp</a> — 44 JSON-RPC 2.0 <code>stdio</code> MCP automation tools with parameterized <code>execFile</code> and <code>PACKAGE_REGEX</code> guardrails;
                 (4) <a href="https://github.com/fatakarim/jarvis-whatsapp-ai" target="_blank" rel="noopener" style="color:var(--accent-green);">jarvis-whatsapp-ai</a> — personal WhatsApp AI triage prototype with <code>.env</code> secret isolation; and
