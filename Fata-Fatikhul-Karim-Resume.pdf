@@ -7,7 +7,7 @@ endobj
 << /Type /Pages /Kids [3 0 R] /Count 1 >>
 endobj
 3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 4 0 R /F2 5 0 R /F3 6 0 R >> >> /Annots [7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R 16 0 R 17 0 R 18 0 R] /Contents 19 0 R >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 4 0 R /F2 5 0 R /F3 6 0 R >> >> /Annots [7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R 16 0 R 17 0 R 18 0 R 19 0 R 20 0 R] /Contents 21 0 R >>
 endobj
 4 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
@@ -34,28 +34,34 @@ endobj
 << /Type /Annot /Subtype /Link /Rect [260.99 765.59 355.50 774.70] /Border [0 0 0] /A << /S /URI /URI (https://hackerone.com/zeonmaltius) >> >>
 endobj
 12 0 obj
-<< /Type /Annot /Subtype /Link /Rect [271.99 542.89 383.32 552.00] /Border [0 0 0] /A << /S /URI /URI (https://hackerone.com/zeonmaltius) >> >>
+<< /Type /Annot /Subtype /Link /Rect [266.47 558.19 375.68 567.17] /Border [0 0 0] /A << /S /URI /URI (https://hackerone.com/zeonmaltius) >> >>
 endobj
 13 0 obj
-<< /Type /Annot /Subtype /Link /Rect [216.46 467.29 301.87 476.40] /Border [0 0 0] /A << /S /URI /URI (https://github.com/fatakarim) >> >>
+<< /Type /Annot /Subtype /Link /Rect [212.26 487.19 296.05 496.17] /Border [0 0 0] /A << /S /URI /URI (https://github.com/fatakarim) >> >>
 endobj
 14 0 obj
-<< /Type /Annot /Subtype /Link /Rect [263.12 394.99 373.76 404.10] /Border [0 0 0] /A << /S /URI /URI (https://github.com/fatakarim/vroot) >> >>
+<< /Type /Annot /Subtype /Link /Rect [257.81 420.99 366.35 429.97] /Border [0 0 0] /A << /S /URI /URI (https://github.com/fatakarim/vroot) >> >>
 endobj
 15 0 obj
-<< /Type /Annot /Subtype /Link /Rect [192.64 331.04 352.87 340.15] /Border [0 0 0] /A << /S /URI /URI (https://github.com/fatakarim/fata-termux-toolkit) >> >>
+<< /Type /Annot /Subtype /Link /Rect [189.00 360.79 346.20 369.77] /Border [0 0 0] /A << /S /URI /URI (https://github.com/fatakarim/fata-termux-toolkit) >> >>
 endobj
 16 0 obj
-<< /Type /Annot /Subtype /Link /Rect [208.97 277.04 381.07 286.15] /Border [0 0 0] /A << /S /URI /URI (https://github.com/fatakarim/android-browser-mcp) >> >>
+<< /Type /Annot /Subtype /Link /Rect [204.95 319.39 373.78 328.37] /Border [0 0 0] /A << /S /URI /URI (https://github.com/fatakarim/android-browser-mcp) >> >>
 endobj
 17 0 obj
-<< /Type /Annot /Subtype /Link /Rect [236.97 232.99 396.79 242.10] /Border [0 0 0] /A << /S /URI /URI (https://github.com/fatakarim/jarvis-whatsapp-ai) >> >>
+<< /Type /Annot /Subtype /Link /Rect [232.28 277.99 389.06 286.97] /Border [0 0 0] /A << /S /URI /URI (https://github.com/fatakarim/jarvis-whatsapp-ai) >> >>
 endobj
 18 0 obj
-<< /Type /Annot /Subtype /Link /Rect [266.81 198.89 346.28 208.00] /Border [0 0 0] /A << /S /URI /URI (https://fatakarim.github.io) >> >>
+<< /Type /Annot /Subtype /Link /Rect [261.41 245.99 339.37 254.97] /Border [0 0 0] /A << /S /URI /URI (https://fatakarim.github.io) >> >>
 endobj
 19 0 obj
-<< /Length 12761 >>
+<< /Type /Annot /Subtype /Link /Rect [188.09 189.19 396.95 198.17] /Border [0 0 0] /A << /S /URI /URI (https://training.linuxfoundation.org/certification/verify/) >> >>
+endobj
+20 0 obj
+<< /Type /Annot /Subtype /Link /Rect [154.82 179.89 430.48 188.87] /Border [0 0 0] /A << /S /URI /URI (https://www.netacad.com/certificates?issuanceId=43f3bf94-5d9c-4837-b9b1-ce1fbe3227ac) >> >>
+endobj
+21 0 obj
+<< /Length 13381 >>
 stream
 0.050 0.080 0.150 rg
 BT /F2 19.50 Tf 40.00 803.89 Td (FATA FATIKHUL KARIM) Tj ET
@@ -77,236 +83,249 @@ ET
 0.060 0.090 0.160 RG
 1.40 w 40.00 761.59 m 555.28 761.59 l S
 0.060 0.090 0.160 rg
-BT /F2 8.40 Tf 40.00 749.09 Td (PROFESSIONAL SUMMARY) Tj ET
+BT /F2 8.20 Tf 40.00 750.79 Td (PROFESSIONAL SUMMARY) Tj ET
 0.180 0.240 0.340 RG
-0.80 w 40.00 746.09 m 555.28 746.09 l S
-BT 40.00 736.29 Td
+0.75 w 40.00 747.99 m 555.28 747.99 l S
+BT 40.00 739.19 Td
 0.140 0.180 0.250 rg /F1 8.10 Tf (Systems, Application Security, and Backend Engineer specializing in C / ARM64 Linux internals, Python 3, Node.js, and OWASP Top 10) Tj
 ET
-BT 40.00 725.49 Td
+BT 40.00 728.39 Td
 0.140 0.180 0.250 rg /F1 8.10 Tf (auditing. Creator of vroot \(v4.4.1\) - a rootless ARM64 Linux OCI container engine featuring Zero-SIGSYS binary rewriting, out-of-process) Tj
 ET
-BT 40.00 714.69 Td
+BT 40.00 717.59 Td
 0.140 0.180 0.250 rg /F1 8.10 Tf (USER_NOTIF/ptrace sandboxing \(--sandbox-strict\), Mini-CRIU v7, native C vwake, and a 57 KB zero-libc Compute-Only Vulkan ICD verified) Tj
 ET
-BT 40.00 703.89 Td
+BT 40.00 706.79 Td
 0.140 0.180 0.250 rg /F1 8.10 Tf (across 5 physical Android devices \(kernels 4.14-6.12\) - alongside sandboxed MCP bridges, zero-dependency AppSec CLIs, and coordinated) Tj
 ET
-BT 40.00 693.09 Td
+BT 40.00 695.99 Td
 0.140 0.180 0.250 rg /F1 8.10 Tf (vulnerability disclosures with Zod schema patches and regression tests.) Tj
 ET
 0.060 0.090 0.160 rg
-BT /F2 8.40 Tf 40.00 673.79 Td (CORE TECHNICAL COMPETENCIES) Tj ET
+BT /F2 8.20 Tf 40.00 678.39 Td (CORE TECHNICAL COMPETENCIES) Tj ET
 0.180 0.240 0.340 RG
-0.80 w 40.00 670.79 m 555.28 670.79 l S
-BT 40.00 660.99 Td
-0.060 0.090 0.160 rg /F2 7.90 Tf (Systems & Linux Internals \(C / ARM64\):) Tj
-0.140 0.180 0.250 rg /F1 7.90 Tf ( Userspace ELF loading \(4K/16K/64K\), ARM64 svc #0 binary rewriting, SECCOMP_RET_USER_NOTIF) Tj
+0.75 w 40.00 675.59 m 555.28 675.59 l S
+BT 40.00 666.79 Td
+0.060 0.090 0.160 rg /F2 7.65 Tf (Systems & Linux Internals \(C / ARM64\):) Tj
+0.140 0.180 0.250 rg /F1 7.65 Tf ( Userspace ELF loading \(4K/16K/64K\), ARM64 svc #0 binary rewriting, SECCOMP_RET_USER_NOTIF /) Tj
 ET
-BT 40.00 650.99 Td
-0.140 0.180 0.250 rg /F1 7.90 Tf (/ ptrace / default-deny cBPF, Userspace OverlayFS \(vmeta v3\), Mini-CRIU v7 \(vtid/MTREE\) & vwake, Freestanding -nostdlib Vulkan Compute) Tj
+BT 40.00 657.39 Td
+0.140 0.180 0.250 rg /F1 7.65 Tf (ptrace / default-deny cBPF, Userspace OverlayFS \(vmeta v3\), Mini-CRIU v7 \(vtid/MTREE\) & vwake, Freestanding -nostdlib Vulkan Compute ICDs,) Tj
 ET
-BT 40.00 640.99 Td
-0.140 0.180 0.250 rg /F1 7.90 Tf (ICDs, DMA-BUF, ASan/UBSan fuzzing.) Tj
+BT 40.00 647.99 Td
+0.140 0.180 0.250 rg /F1 7.65 Tf (DMA-BUF, ASan/UBSan fuzzing.) Tj
 ET
-BT 40.00 629.79 Td
-0.060 0.090 0.160 rg /F2 7.90 Tf (Application Security \(OWASP Top 10\):) Tj
-0.140 0.180 0.250 rg /F1 7.90 Tf ( Broken Access Control \(IDOR\), Business-Logic & Numeric Boundary Auditing, HTTP Security Headers) Tj
+BT 40.00 637.69 Td
+0.060 0.090 0.160 rg /F2 7.65 Tf (Application Security \(OWASP Top 10\):) Tj
+0.140 0.180 0.250 rg /F1 7.65 Tf ( Broken Access Control \(IDOR\), Business-Logic & Numeric Boundary Auditing, HTTP Security Headers \(CSP,) Tj
 ET
-BT 40.00 619.79 Td
-0.140 0.180 0.250 rg /F1 7.90 Tf (\(CSP, HSTS, Helmet\), CORS & Cookie Flags, Passive DNS/OSINT \(SPF/DMARC/CAA\), Burp Suite, Nuclei.) Tj
+BT 40.00 628.29 Td
+0.140 0.180 0.250 rg /F1 7.65 Tf (HSTS, Helmet\), CORS & Cookie Flags, Passive DNS/OSINT \(SPF/DMARC/CAA\), Burp Suite, Nuclei.) Tj
+ET
+BT 40.00 617.99 Td
+0.060 0.090 0.160 rg /F2 7.65 Tf (Python 3 \(OCI Runtime & Security Tooling\):) Tj
+0.140 0.180 0.250 rg /F1 7.65 Tf ( Zero-dependency OCI registry/layer engines \(SHA-256 verification\), Docker Engine API v1.47 daemons,) Tj
 ET
 BT 40.00 608.59 Td
-0.060 0.090 0.160 rg /F2 7.90 Tf (Python 3 \(OCI Runtime & Security Tooling\):) Tj
-0.140 0.180 0.250 rg /F1 7.90 Tf ( Zero-dependency OCI registry/layer engines \(SHA-256 verification\), Docker Engine API v1.47) Tj
+0.140 0.180 0.250 rg /F1 7.65 Tf (HTTP/SSL probing \(urllib, ssl, socket\), multi-threaded concurrency, unittest.) Tj
 ET
-BT 40.00 598.59 Td
-0.140 0.180 0.250 rg /F1 7.90 Tf (daemons, HTTP/SSL probing \(urllib, ssl, socket\), multi-threaded concurrency, unittest.) Tj
+BT 40.00 598.29 Td
+0.060 0.090 0.160 rg /F2 7.65 Tf (Node.js, Protocols & CI/CD:) Tj
+0.140 0.180 0.250 rg /F1 7.65 Tf ( JSON-RPC 2.0 MCP servers, Express.js + Zod, parameterized child_process.execFile, Android ADB & Chrome CDP,) Tj
 ET
-BT 40.00 587.39 Td
-0.060 0.090 0.160 rg /F2 7.90 Tf (Node.js, Protocols & CI/CD:) Tj
-0.140 0.180 0.250 rg /F1 7.90 Tf ( JSON-RPC 2.0 MCP servers, Express.js + Zod, parameterized child_process.execFile, Android ADB & Chrome) Tj
-ET
-BT 40.00 577.39 Td
-0.140 0.180 0.250 rg /F1 7.90 Tf (CDP, Android NDK API 26, SLSA v1 attestations & QEMU ARM64 GitHub Actions CI.) Tj
+BT 40.00 588.89 Td
+0.140 0.180 0.250 rg /F1 7.65 Tf (Android NDK API 26, SLSA v1 attestations & QEMU ARM64 GitHub Actions CI.) Tj
 ET
 0.060 0.090 0.160 rg
-BT /F2 8.40 Tf 40.00 557.69 Td (SECURITY RESEARCH & ENGINEERING EXPERIENCE) Tj ET
+BT /F2 8.20 Tf 40.00 571.79 Td (SECURITY RESEARCH & ENGINEERING EXPERIENCE) Tj ET
 0.180 0.240 0.340 RG
-0.80 w 40.00 554.69 m 555.28 554.69 l S
-BT 40.00 544.89 Td
-0.060 0.090 0.160 rg /F2 8.40 Tf (Application Security Researcher \(Coordinated Disclosure\)) Tj
-0.240 0.260 0.780 rg /F2 7.90 Tf (  | HackerOne \(@zeonmaltius\)) Tj
+0.75 w 40.00 568.99 m 555.28 568.99 l S
+BT 40.00 560.19 Td
+0.060 0.090 0.160 rg /F2 8.20 Tf (Application Security Researcher \(Coordinated Disclosure\)) Tj
+0.240 0.260 0.780 rg /F2 7.75 Tf (  | HackerOne \(@zeonmaltius\)) Tj
 ET
 0.300 0.360 0.450 rg
-BT /F3 7.60 Tf 491.49 544.89 Td (Oct 2026 - Present) Tj ET
+BT /F3 7.45 Tf 492.75 560.19 Td (Oct 2026 - Present) Tj ET
 0.240 0.260 0.780 rg
-BT /F2 7.90 Tf 42.50 534.89 Td (-) Tj ET
-BT 51.00 534.89 Td
-0.060 0.090 0.160 rg /F2 7.90 Tf (Authorized Agricultural Ration Solver API Assessment \(Oct 9-14, 2026\):) Tj
-0.140 0.180 0.250 rg /F1 7.90 Tf ( Executed a coordinated security review of an Express.js livestock) Tj
+BT /F2 7.65 Tf 42.50 550.89 Td (-) Tj ET
+BT 51.00 550.89 Td
+0.060 0.090 0.160 rg /F2 7.65 Tf (Authorized Agricultural Ration Solver API Assessment \(Oct 9-14, 2026\):) Tj
+0.140 0.180 0.250 rg /F1 7.65 Tf ( Executed a coordinated security review of an Express.js livestock ration) Tj
 ET
-BT 51.00 524.94 Td
-0.140 0.180 0.250 rg /F1 7.90 Tf (ration formulation platform. Identified and responsibly disclosed 8 findings \(2 High, 4 Medium, 1 Low, 1 Informational\), including unauthenticated) Tj
+BT 51.00 541.49 Td
+0.140 0.180 0.250 rg /F1 7.65 Tf (formulation platform. Identified and responsibly disclosed 8 findings \(2 High, 4 Medium, 1 Low, 1 Informational\), including unauthenticated GET) Tj
 ET
-BT 51.00 514.99 Td
-0.140 0.180 0.250 rg /F1 7.90 Tf (GET /api/history exposure \(38 records, CVSS 7.5 High\), missing numeric bounds on POST /api/feeds \(CVSS 7.5 High\), client solver freeze on) Tj
+BT 51.00 532.09 Td
+0.140 0.180 0.250 rg /F1 7.65 Tf (/api/history exposure \(38 records, CVSS 7.5 High\), missing numeric bounds on POST /api/feeds \(CVSS 7.5 High\), client solver freeze on BB <= 0) Tj
 ET
-BT 51.00 505.04 Td
-0.140 0.180 0.250 rg /F1 7.90 Tf (BB <= 0 \(CVSS 6.5 Med\), and wildcard CORS \(*\) policies \(CVSS 5.3 Med\).) Tj
+BT 51.00 522.69 Td
+0.140 0.180 0.250 rg /F1 7.65 Tf (\(CVSS 6.5 Med\), and wildcard CORS \(*\) policies \(CVSS 5.3 Med\).) Tj
 ET
 0.240 0.260 0.780 rg
-BT /F2 7.90 Tf 42.50 493.89 Td (-) Tj ET
-BT 51.00 493.89 Td
-0.060 0.090 0.160 rg /F2 7.90 Tf (Production Remediation & Verification:) Tj
-0.140 0.180 0.250 rg /F1 7.90 Tf ( Published full Root-Cause Analysis with explicit maintainer approval \(Oct 15, 2026\), delivering Zod) Tj
+BT /F2 7.65 Tf 42.50 512.39 Td (-) Tj ET
+BT 51.00 512.39 Td
+0.060 0.090 0.160 rg /F2 7.65 Tf (Production Remediation & Verification:) Tj
+0.140 0.180 0.250 rg /F1 7.65 Tf ( Published full Root-Cause Analysis with explicit maintainer approval \(Oct 15, 2026\), delivering Zod) Tj
 ET
-BT 51.00 483.94 Td
-0.140 0.180 0.250 rg /F1 7.90 Tf (validation schemas, ownership-scoped auth middleware, and Jest regression unit tests.) Tj
+BT 51.00 502.99 Td
+0.140 0.180 0.250 rg /F1 7.65 Tf (validation schemas, ownership-scoped auth middleware, and Jest regression unit tests.) Tj
 ET
-BT 40.00 469.29 Td
-0.060 0.090 0.160 rg /F2 8.40 Tf (Open-Source Systems & Security Developer) Tj
-0.240 0.260 0.780 rg /F2 7.90 Tf (  | GitHub \(@fatakarim\)) Tj
+BT 40.00 489.19 Td
+0.060 0.090 0.160 rg /F2 8.20 Tf (Open-Source Systems & Security Developer) Tj
+0.240 0.260 0.780 rg /F2 7.75 Tf (  | GitHub \(@fatakarim\)) Tj
 ET
 0.300 0.360 0.450 rg
-BT /F3 7.60 Tf 491.07 469.29 Td (Jun 2026 - Present) Tj ET
+BT /F3 7.45 Tf 492.33 489.19 Td (Jun 2026 - Present) Tj ET
 0.240 0.260 0.780 rg
-BT /F2 7.90 Tf 42.50 459.29 Td (-) Tj ET
-BT 51.00 459.29 Td
-0.060 0.090 0.160 rg /F2 7.90 Tf (5 Original Engineering Repositories \(+ Automated Profile Dashboard\):) Tj
-0.140 0.180 0.250 rg /F1 7.90 Tf ( Authored ~43.9k LOC C/H/ASM + ~8.6k LOC Python 3 for vroot) Tj
+BT /F2 7.65 Tf 42.50 479.89 Td (-) Tj ET
+BT 51.00 479.89 Td
+0.060 0.090 0.160 rg /F2 7.65 Tf (5 Original Engineering Repositories \(+ Automated Profile Dashboard\):) Tj
+0.140 0.180 0.250 rg /F1 7.65 Tf ( Authored ~43.9k LOC C/H/ASM + ~8.6k LOC Python 3 for vroot v4.4.1) Tj
 ET
-BT 51.00 449.34 Td
-0.140 0.180 0.250 rg /F1 7.90 Tf (v4.4.1 gated by 6/6 Fortress static gates, 152,000 ASan+UBSan fuzz iterations, 349+ security tests, 4/4 SLSA v1 attestations, 4-kernel QEMU) Tj
+BT 51.00 470.49 Td
+0.140 0.180 0.250 rg /F1 7.65 Tf (gated by 6/6 Fortress static gates, 152,000 ASan+UBSan fuzz iterations, 349+ security tests, 4/4 SLSA v1 attestations, 4-kernel QEMU CI matrix,) Tj
 ET
-BT 51.00 439.39 Td
-0.140 0.180 0.250 rg /F1 7.90 Tf (CI matrix, and 5 physical Android ARM64 devices - alongside Python AppSec CLI \(10 CI tests\), 44 MCP tools \(5 CI tests\), and WhatsApp AI) Tj
+BT 51.00 461.09 Td
+0.140 0.180 0.250 rg /F1 7.65 Tf (and 5 physical Android ARM64 devices - alongside Python AppSec CLI \(10 CI tests\), 44 MCP tools \(5 CI tests\), and WhatsApp AI triage prototype \(3) Tj
 ET
-BT 51.00 429.44 Td
-0.140 0.180 0.250 rg /F1 7.90 Tf (triage prototype \(3 unit tests\).) Tj
+BT 51.00 451.69 Td
+0.140 0.180 0.250 rg /F1 7.65 Tf (unit tests\).) Tj
 ET
 0.060 0.090 0.160 rg
-BT /F2 8.40 Tf 40.00 409.79 Td (ENGINEERING CASE STUDIES & PROJECTS) Tj ET
+BT /F2 8.20 Tf 40.00 434.59 Td (ENGINEERING CASE STUDIES & PROJECTS) Tj ET
 0.180 0.240 0.340 RG
-0.80 w 40.00 406.79 m 555.28 406.79 l S
-BT 40.00 396.99 Td
-0.060 0.090 0.160 rg /F2 8.40 Tf (vroot v4.4.1 - Rootless ARM64 OCI Engine & Vulkan ICD) Tj
-0.240 0.260 0.780 rg /F2 7.90 Tf (  | github.com/fatakarim/vroot) Tj
+0.75 w 40.00 431.79 m 555.28 431.79 l S
+BT 40.00 422.99 Td
+0.060 0.090 0.160 rg /F2 8.20 Tf (vroot v4.4.1 - Rootless ARM64 OCI Engine & Vulkan ICD) Tj
+0.240 0.260 0.780 rg /F2 7.75 Tf (  | github.com/fatakarim/vroot) Tj
 ET
 0.300 0.360 0.450 rg
-BT /F3 7.60 Tf 463.20 396.99 Td (C / ARM64 ASM / Python 3) Tj ET
+BT /F3 7.45 Tf 465.02 422.99 Td (C / ARM64 ASM / Python 3) Tj ET
 0.240 0.260 0.780 rg
-BT /F2 7.90 Tf 42.50 386.99 Td (-) Tj ET
-BT 51.00 386.99 Td
-0.140 0.180 0.250 rg /F1 7.90 Tf (Built a rootless ARM64 Linux OCI engine for non-root Android & Linux with Zero-SIGSYS svc #0 rewriting \(7.79 us pinned newfstatat, 1.13x) Tj
+BT /F2 7.65 Tf 42.50 413.69 Td (-) Tj ET
+BT 51.00 413.69 Td
+0.140 0.180 0.250 rg /F1 7.65 Tf (Built a rootless ARM64 Linux OCI engine for non-root Android & Linux with Zero-SIGSYS svc #0 rewriting \(7.79 us pinned newfstatat, 1.13x native,) Tj
 ET
-BT 51.00 377.04 Td
-0.140 0.180 0.250 rg /F1 7.90 Tf (native, 49.3x faster than PRoot\), out-of-process --sandbox / --sandbox-strict \(USER_NOTIF on 5.9+ & ptrace on 4.14-5.8, 83 hard-denied + 33) Tj
+BT 51.00 404.29 Td
+0.140 0.180 0.250 rg /F1 7.65 Tf (49.3x faster than PRoot\), out-of-process --sandbox / --sandbox-strict \(USER_NOTIF on 5.9+ & ptrace on 4.14-5.8, 83 hard-denied + 33 mediated +) Tj
 ET
-BT 51.00 367.09 Td
-0.140 0.180 0.250 rg /F1 7.90 Tf (mediated + 139 strict-allowlist syscalls, O_NOFOLLOW + ADDFD, loopback isolation, --read-only, --pids-limit, --no-net\), OverlayFS + vmeta v3,) Tj
+BT 51.00 394.89 Td
+0.140 0.180 0.250 rg /F1 7.65 Tf (139 strict-allowlist syscalls, O_NOFOLLOW + ADDFD, loopback isolation, --read-only, --pids-limit, --no-net\), OverlayFS + vmeta v3, Mini-CRIU v7) Tj
 ET
-BT 51.00 357.14 Td
-0.140 0.180 0.250 rg /F1 7.90 Tf (Mini-CRIU v7 \(HMAC-SHA256 .vckpt, vtid/MTREE\) + 18 KB C vwake \(~560 kB idle, 164 ms --sandbox wake\), and a 57 KB zero-libc Vulkan) Tj
+BT 51.00 385.49 Td
+0.140 0.180 0.250 rg /F1 7.65 Tf (\(HMAC-SHA256 .vckpt, vtid/MTREE\) + 18 KB C vwake \(~560 kB idle, 164 ms --sandbox wake\), and a 57 KB zero-libc Vulkan Compute ICD \(0) Tj
 ET
-BT 51.00 347.19 Td
-0.140 0.180 0.250 rg /F1 7.90 Tf (Compute ICD \(0 DT_NEEDED, DMA-BUF 7.25 GFLOP/s Mali-G57 Linux 6.12.58 & Adreno Turnip\).) Tj
+BT 51.00 376.09 Td
+0.140 0.180 0.250 rg /F1 7.65 Tf (DT_NEEDED, DMA-BUF 7.25 GFLOP/s Mali-G57 Linux 6.12.58 & Adreno Turnip\).) Tj
 ET
-BT 40.00 333.04 Td
-0.060 0.090 0.160 rg /F2 8.40 Tf (Fata Recon & AppSec Audit Suite v3.0) Tj
-0.240 0.260 0.780 rg /F2 7.90 Tf (  | github.com/fatakarim/fata-termux-toolkit) Tj
+BT 40.00 362.79 Td
+0.060 0.090 0.160 rg /F2 8.20 Tf (Fata Recon & AppSec Audit Suite v3.0) Tj
+0.240 0.260 0.780 rg /F2 7.75 Tf (  | github.com/fatakarim/fata-termux-toolkit) Tj
 ET
 0.300 0.360 0.450 rg
-BT /F3 7.60 Tf 472.06 333.04 Td (Python 3 / GitHub Action) Tj ET
+BT /F3 7.45 Tf 473.70 362.79 Td (Python 3 / GitHub Action) Tj ET
 0.240 0.260 0.780 rg
-BT /F2 7.90 Tf 42.50 323.04 Td (-) Tj ET
-BT 51.00 323.04 Td
-0.140 0.180 0.250 rg /F1 7.90 Tf (Zero-dependency Python 3 CLI & Composite GitHub Action \(action.yml\) backed by 10 automated CI tests \(6 Python unittest + 4 Node.js) Tj
+BT /F2 7.65 Tf 42.50 353.49 Td (-) Tj ET
+BT 51.00 353.49 Td
+0.140 0.180 0.250 rg /F1 7.65 Tf (Zero-dependency Python 3 CLI & Composite GitHub Action \(action.yml\) backed by 10 automated CI tests \(6 Python unittest + 4 Node.js) Tj
 ET
-BT 51.00 313.09 Td
-0.140 0.180 0.250 rg /F1 7.90 Tf (SOLVER-01..08 blueprint tests\): audits HTTP Security Headers \(CSP, HSTS, XFO\), CORS reflection & cookie flags, aggregates passive) Tj
+BT 51.00 344.09 Td
+0.140 0.180 0.250 rg /F1 7.65 Tf (SOLVER-01..08 blueprint tests\): audits HTTP Security Headers \(CSP, HSTS, XFO\), CORS reflection & cookie flags, aggregates passive subdomain) Tj
 ET
-BT 51.00 303.14 Td
-0.140 0.180 0.250 rg /F1 7.90 Tf (subdomain OSINT \(AlienVault OTX, HackerTarget, crt.sh\), and runs authorized boundary fuzzing \(--confirm-authorized\) with JSON/Markdown) Tj
+BT 51.00 334.69 Td
+0.140 0.180 0.250 rg /F1 7.65 Tf (OSINT \(AlienVault OTX, HackerTarget, crt.sh\), and runs authorized boundary fuzzing \(--confirm-authorized\) with JSON/Markdown CI reports.) Tj
 ET
-BT 51.00 293.19 Td
-0.140 0.180 0.250 rg /F1 7.90 Tf (CI reports.) Tj
-ET
-BT 40.00 279.04 Td
-0.060 0.090 0.160 rg /F2 8.40 Tf (Sandboxed MCP Device & Browser Bridge) Tj
-0.240 0.260 0.780 rg /F2 7.90 Tf (  | github.com/fatakarim/android-browser-mcp) Tj
+BT 40.00 321.39 Td
+0.060 0.090 0.160 rg /F2 8.20 Tf (Sandboxed MCP Device & Browser Bridge) Tj
+0.240 0.260 0.780 rg /F2 7.75 Tf (  | github.com/fatakarim/android-browser-mcp) Tj
 ET
 0.300 0.360 0.450 rg
-BT /F3 7.60 Tf 471.66 279.04 Td (Node.js / JSON-RPC 2.0) Tj ET
+BT /F3 7.45 Tf 473.31 321.39 Td (Node.js / JSON-RPC 2.0) Tj ET
 0.240 0.260 0.780 rg
-BT /F2 7.90 Tf 42.50 269.04 Td (-) Tj ET
-BT 51.00 269.04 Td
-0.140 0.180 0.250 rg /F1 7.90 Tf (Node.js JSON-RPC stdio MCP server exposing 44 structured automation tools for physical Android hardware \(ADB XML Accessibility Tree) Tj
+BT /F2 7.65 Tf 42.50 312.09 Td (-) Tj ET
+BT 51.00 312.09 Td
+0.140 0.180 0.250 rg /F1 7.65 Tf (Node.js JSON-RPC stdio MCP server exposing 44 structured automation tools for physical Android hardware \(ADB XML Accessibility Tree parsing\)) Tj
 ET
-BT 51.00 259.09 Td
-0.140 0.180 0.250 rg /F1 7.90 Tf (parsing\) and headless Chromium \(CDP\) with parameterized execFile, PACKAGE_REGEX allowlists, read-only shell prefix allowlist, and 5) Tj
+BT 51.00 302.69 Td
+0.140 0.180 0.250 rg /F1 7.65 Tf (and headless Chromium \(CDP\) with parameterized execFile, PACKAGE_REGEX allowlists, read-only shell prefix allowlist, and 5 automated CI) Tj
 ET
-BT 51.00 249.14 Td
-0.140 0.180 0.250 rg /F1 7.90 Tf (automated CI guardrail tests.) Tj
+BT 51.00 293.29 Td
+0.140 0.180 0.250 rg /F1 7.65 Tf (guardrail tests.) Tj
 ET
-BT 40.00 234.99 Td
-0.060 0.090 0.160 rg /F2 8.40 Tf (JARVIS - Personal WhatsApp AI Triage Prototype) Tj
-0.240 0.260 0.780 rg /F2 7.90 Tf (  | github.com/fatakarim/jarvis-whatsapp-ai) Tj
+BT 40.00 279.99 Td
+0.060 0.090 0.160 rg /F2 8.20 Tf (JARVIS - Personal WhatsApp AI Triage Prototype) Tj
+0.240 0.260 0.780 rg /F2 7.75 Tf (  | github.com/fatakarim/jarvis-whatsapp-ai) Tj
 ET
 0.300 0.360 0.450 rg
-BT /F3 7.60 Tf 465.74 234.99 Td (Node.js / Gemini 2.5 Flash) Tj ET
+BT /F3 7.45 Tf 467.50 279.99 Td (Node.js / Gemini 2.5 Flash) Tj ET
 0.240 0.260 0.780 rg
-BT /F2 7.90 Tf 42.50 224.99 Td (-) Tj ET
-BT 51.00 224.99 Td
-0.140 0.180 0.250 rg /F1 7.90 Tf (Personal Baileys WebSocket + Gemini 2.5 Flash triage prototype featuring deterministic 2,000ms typing presence simulation, unit-tested @g.us) Tj
+BT /F2 7.65 Tf 42.50 270.69 Td (-) Tj ET
+BT 51.00 270.69 Td
+0.140 0.180 0.250 rg /F1 7.65 Tf (Personal Baileys WebSocket + Gemini 2.5 Flash triage prototype featuring deterministic 2,000ms typing presence simulation, unit-tested @g.us) Tj
 ET
-BT 51.00 215.04 Td
-0.140 0.180 0.250 rg /F1 7.90 Tf (group broadcast filtering \(3 tests, 0 group LLM calls\), and env-isolated secrets.) Tj
+BT 51.00 261.29 Td
+0.140 0.180 0.250 rg /F1 7.65 Tf (group broadcast filtering \(3 tests, 0 group LLM calls\), and env-isolated secrets.) Tj
 ET
-BT 40.00 200.89 Td
-0.060 0.090 0.160 rg /F2 8.40 Tf (Engineering Portfolio, RCA Writeups & DoH DNS Auditor) Tj
-0.240 0.260 0.780 rg /F2 7.90 Tf (  | fatakarim.github.io) Tj
+BT 40.00 247.99 Td
+0.060 0.090 0.160 rg /F2 8.20 Tf (Engineering Portfolio, RCA Writeups & DoH DNS Auditor) Tj
+0.240 0.260 0.780 rg /F2 7.75 Tf (  | fatakarim.github.io) Tj
 ET
 0.300 0.360 0.450 rg
-BT /F3 7.60 Tf 497.42 200.89 Td (HTML / CSS / JS) Tj ET
+BT /F3 7.45 Tf 498.56 247.99 Td (HTML / CSS / JS) Tj ET
 0.240 0.260 0.780 rg
-BT /F2 7.90 Tf 42.50 190.89 Td (-) Tj ET
-BT 51.00 190.89 Td
-0.140 0.180 0.250 rg /F1 7.90 Tf (Bilingual \(EN/ID\) portfolio hosting standalone root-cause analysis articles, an Interactive AppSec Remediation Sandbox \(SOLVER-01..08\),) Tj
+BT /F2 7.65 Tf 42.50 238.69 Td (-) Tj ET
+BT 51.00 238.69 Td
+0.140 0.180 0.250 rg /F1 7.65 Tf (Bilingual \(EN/ID\) portfolio hosting standalone root-cause analysis articles, an Interactive AppSec Remediation Sandbox \(SOLVER-01..08\), client-side) Tj
 ET
-BT 51.00 180.94 Td
-0.140 0.180 0.250 rg /F1 7.90 Tf (client-side dual-provider DoH DNS posture analyzer \(Cloudflare/Google failover\), RFC 9116 security.txt, and standalone HTML5 Canvas) Tj
+BT 51.00 229.29 Td
+0.140 0.180 0.250 rg /F1 7.65 Tf (dual-provider DoH DNS posture analyzer \(Cloudflare/Google failover\), RFC 9116 security.txt, and standalone HTML5 Canvas Cyber-Dino mini-game) Tj
 ET
-BT 51.00 170.99 Td
-0.140 0.180 0.250 rg /F1 7.90 Tf (Cyber-Dino mini-game \(/cyber-dino/\).) Tj
+BT 51.00 219.89 Td
+0.140 0.180 0.250 rg /F1 7.65 Tf (\(/cyber-dino/\).) Tj
 ET
 0.060 0.090 0.160 rg
-BT /F2 8.40 Tf 40.00 151.34 Td (EDUCATION & AVAILABILITY) Tj ET
+BT /F2 8.20 Tf 40.00 202.79 Td (CERTIFICATIONS) Tj ET
 0.180 0.240 0.340 RG
-0.80 w 40.00 148.34 m 555.28 148.34 l S
-BT 40.00 138.54 Td
-0.060 0.090 0.160 rg /F2 8.40 Tf (Universitas Jenderal Soedirman \(UNSOED\)) Tj
-0.240 0.260 0.780 rg /F2 7.90 Tf (  | D3 in Animal Husbandry \(Budidaya Ternak\)) Tj
+0.75 w 40.00 199.99 m 555.28 199.99 l S
+BT 40.00 191.19 Td
+0.060 0.090 0.160 rg /F2 8.20 Tf (Developing Secure Software \(LFD121\)) Tj
+0.240 0.260 0.780 rg /F2 7.75 Tf (  | The Linux Foundation & OpenSSF \(ID: LF-ghi15p4u20\)) Tj
 ET
 0.300 0.360 0.450 rg
-BT /F3 7.60 Tf 462.76 138.54 Td (Expected Graduation: 2027) Tj ET
+BT /F3 7.45 Tf 510.97 191.19 Td (Dec 31, 2026) Tj ET
+BT 40.00 181.89 Td
+0.060 0.090 0.160 rg /F2 8.20 Tf (Introduction to Cybersecurity) Tj
+0.240 0.260 0.780 rg /F2 7.75 Tf (  | Cisco Networking Academy \(ID: 43f3bf94-5d9c-4837-b9b1-ce1fbe3227ac\)) Tj
+ET
+0.300 0.360 0.450 rg
+BT /F3 7.45 Tf 510.96 181.89 Td (Aug 30, 2026) Tj ET
+0.060 0.090 0.160 rg
+BT /F2 8.20 Tf 40.00 165.79 Td (EDUCATION & AVAILABILITY) Tj ET
+0.180 0.240 0.340 RG
+0.75 w 40.00 162.99 m 555.28 162.99 l S
+BT 40.00 154.19 Td
+0.060 0.090 0.160 rg /F2 8.20 Tf (Universitas Jenderal Soedirman \(UNSOED\)) Tj
+0.240 0.260 0.780 rg /F2 7.75 Tf (  | D3 in Animal Husbandry \(Budidaya Ternak\)) Tj
+ET
+0.300 0.360 0.450 rg
+BT /F3 7.45 Tf 464.58 154.19 Td (Expected Graduation: 2027) Tj ET
 0.240 0.260 0.780 rg
-BT /F2 7.90 Tf 42.50 128.54 Td (-) Tj ET
-BT 51.00 128.54 Td
-0.060 0.090 0.160 rg /F2 7.90 Tf (Work Availability & Logistics:) Tj
-0.140 0.180 0.250 rg /F1 7.90 Tf ( Flexible schedule for Full-Time or Paid Internship roles; available immediately for Remote, Hybrid, or On-Site) Tj
+BT /F2 7.65 Tf 42.50 144.89 Td (-) Tj ET
+BT 51.00 144.89 Td
+0.060 0.090 0.160 rg /F2 7.65 Tf (Work Availability & Logistics:) Tj
+0.140 0.180 0.250 rg /F1 7.65 Tf ( Flexible schedule for Full-Time or Paid Internship roles; available immediately for Remote, Hybrid, or On-Site) Tj
 ET
-BT 51.00 118.59 Td
-0.140 0.180 0.250 rg /F1 7.90 Tf (Relocation \(Jakarta / Bandung / Java\).) Tj
+BT 51.00 135.49 Td
+0.140 0.180 0.250 rg /F1 7.65 Tf (Relocation \(Jakarta / Bandung / Java\).) Tj
 ET
 0.240 0.260 0.780 rg
-BT /F2 7.90 Tf 42.50 107.44 Td (-) Tj ET
-BT 51.00 107.44 Td
-0.060 0.090 0.160 rg /F2 7.90 Tf (Cross-Disciplinary Focus:) Tj
-0.140 0.180 0.250 rg /F1 7.90 Tf ( Combined quantitative agricultural nutrition modeling with self-directed systems engineering and application) Tj
+BT /F2 7.65 Tf 42.50 125.19 Td (-) Tj ET
+BT 51.00 125.19 Td
+0.060 0.090 0.160 rg /F2 7.65 Tf (Cross-Disciplinary Focus:) Tj
+0.140 0.180 0.250 rg /F1 7.65 Tf ( Combined quantitative agricultural nutrition modeling with self-directed systems engineering and application security) Tj
 ET
-BT 51.00 97.49 Td
-0.140 0.180 0.250 rg /F1 7.90 Tf (security specialization to audit domain-specific mathematical solvers and backend APIs.) Tj
+BT 51.00 115.79 Td
+0.140 0.180 0.250 rg /F1 7.65 Tf (specialization to audit domain-specific mathematical solvers and backend APIs.) Tj
 ET
 0.820 0.860 0.900 RG
 0.50 w 40.00 36.00 m 555.28 36.00 l S
@@ -315,29 +334,31 @@ BT /F3 6.90 Tf 95.29 24.50 Td (Updated January 2027  |  Verified metrics synced 
 endstream
 endobj
 xref
-0 20
+0 22
 0000000000 65535 f 
 0000000015 00000 n 
 0000000064 00000 n 
 0000000121 00000 n 
-0000000365 00000 n 
-0000000462 00000 n 
-0000000564 00000 n 
-0000000669 00000 n 
-0000000824 00000 n 
-0000000977 00000 n 
-0000001149 00000 n 
-0000001304 00000 n 
-0000001464 00000 n 
-0000001624 00000 n 
-0000001779 00000 n 
-0000001940 00000 n 
-0000002115 00000 n 
-0000002290 00000 n 
-0000002464 00000 n 
-0000002618 00000 n 
+0000000379 00000 n 
+0000000476 00000 n 
+0000000578 00000 n 
+0000000683 00000 n 
+0000000838 00000 n 
+0000000991 00000 n 
+0000001163 00000 n 
+0000001318 00000 n 
+0000001478 00000 n 
+0000001638 00000 n 
+0000001793 00000 n 
+0000001954 00000 n 
+0000002129 00000 n 
+0000002304 00000 n 
+0000002478 00000 n 
+0000002632 00000 n 
+0000002817 00000 n 
+0000003028 00000 n 
 trailer
-<< /Size 20 /Root 1 0 R >>
+<< /Size 22 /Root 1 0 R >>
 startxref
-15433
+16463
 %%EOF
