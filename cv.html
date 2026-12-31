@@ -149,14 +149,14 @@
     <section class="section">
       <h2 class="section-title">Professional Summary</h2>
       <p class="summary">
-        Systems, Application Security, and Backend Engineer specializing in <strong>C / ARM64 Linux internals, Python 3, Node.js</strong>, and <strong>OWASP Top 10 auditing</strong>. Creator of <strong>vroot (v4.0.2)</strong>—a rootless ARM64 Linux OCI container engine featuring Zero-SIGSYS binary rewriting, an out-of-process <code>SECCOMP_RET_USER_NOTIF</code> sandbox, Mini-CRIU v5, and a 57 KB zero-libc Compute-Only Vulkan ICD verified across 5 physical Android devices (kernels 4.14–6.12)—alongside sandboxed MCP bridges, zero-dependency AppSec CLIs, and coordinated vulnerability disclosures with Zod schema patches and regression tests.
+        Systems, Application Security, and Backend Engineer specializing in <strong>C / ARM64 Linux internals, Python 3, Node.js</strong>, and <strong>OWASP Top 10 auditing</strong>. Creator of <strong>vroot (v4.4.1)</strong>—a rootless ARM64 Linux OCI container engine featuring Zero-SIGSYS binary rewriting, out-of-process <code>USER_NOTIF</code>/<code>ptrace</code> sandboxing (<code>--sandbox-strict</code>), Mini-CRIU v7, native C <code>vwake</code>, and a 57 KB zero-libc Compute-Only Vulkan ICD verified across 5 physical Android devices (kernels 4.14–6.12)—alongside sandboxed MCP bridges, zero-dependency AppSec CLIs, and coordinated vulnerability disclosures with Zod schema patches and regression tests.
       </p>
     </section>
 
     <section class="section">
       <h2 class="section-title">Core Technical Competencies</h2>
       <div class="skills-list">
-        <div><strong>Systems &amp; Linux Internals (C / ARM64):</strong> Userspace ELF loading (4K/16K/64K), ARM64 <code>svc #0</code> binary rewriting, <code>SECCOMP_RET_USER_NOTIF</code> / <code>ADDFD</code> / cBPF, Userspace OverlayFS, Mini-CRIU (<code>rt_sigreturn</code>), Freestanding <code>-nostdlib</code> Vulkan Compute ICDs, <code>DMA-BUF</code>, ASan/UBSan Fuzzing</div>
+        <div><strong>Systems &amp; Linux Internals (C / ARM64):</strong> Userspace ELF loading (4K/16K/64K), ARM64 <code>svc #0</code> binary rewriting, <code>SECCOMP_RET_USER_NOTIF</code> / <code>ptrace</code> / default-deny cBPF, Userspace OverlayFS (<code>vmeta v3</code>), Mini-CRIU v7 (<code>vtid</code>/<code>MTREE</code>) &amp; <code>vwake</code>, Freestanding <code>-nostdlib</code> Vulkan Compute ICDs, <code>DMA-BUF</code>, ASan/UBSan Fuzzing</div>
         <div><strong>Application Security (OWASP Top 10):</strong> Broken Access Control (IDOR), Business-Logic &amp; Numeric Boundary Auditing, HTTP Security Headers (CSP, HSTS, Helmet), CORS &amp; Cookie Flags, Passive DNS/OSINT (SPF/DMARC), Burp Suite, Nuclei</div>
         <div><strong>Python 3 (OCI Runtime &amp; Security Tooling):</strong> Zero-dependency OCI image/registry clients (SHA-256 verification), Docker Engine API v1.47 daemons, HTTP/SSL probing (<code>urllib</code>, <code>ssl</code>, <code>socket</code>), multi-threaded concurrency, <code>unittest</code></div>
         <div><strong>Node.js, Protocols &amp; CI/CD:</strong> JSON-RPC 2.0 MCP servers, Express.js + <code>Zod</code>, parameterized <code>execFile</code>, Android ADB &amp; Chrome CDP, Android NDK API 26 &amp; QEMU GitHub Actions CI</div>
@@ -183,7 +183,7 @@
           <span class="exp-date">Jun 2026 – Present</span>
         </div>
         <ul class="bullets">
-          <li>Maintaining 5 public repositories across C, ARM64 assembly, Python 3, and Node.js: authored ~13k LOC for <code>vroot v4.0.2</code> gated by 110,000 ASan+UBSan fuzz cases, 39 security &amp; extraction regression tests, SLSA build provenance attestation, and a 4-kernel QEMU CI matrix + 5 physical Android ARM64 devices, alongside 510+ lines of zero-dependency Python AppSec tooling and 44 MCP automation tools.</li>
+          <li>Maintaining 5 original engineering repositories across C, ARM64 assembly, Python 3, and Node.js (+ automated GitHub profile dashboard): authored ~43.9k LOC C/H/ASM + ~8.6k LOC Python 3 for <code>vroot v4.4.1</code> gated by 6/6 Fortress static gates, 152,000 ASan+UBSan fuzz iterations, 349+ security &amp; regression tests, 4/4 SLSA v1 provenance attestations, a 4-kernel QEMU CI matrix, and 5 physical Android ARM64 devices—alongside zero-dependency Python AppSec tooling (10 CI tests), 44 MCP tools (5 CI tests), and WhatsApp AI triage prototype (3 unit tests).</li>
         </ul>
       </div>
     </section>
@@ -193,10 +193,10 @@
 
       <div class="exp-item">
         <div class="exp-head">
-          <div><span class="exp-title">vroot v4.0.2 — Rootless ARM64 OCI Engine &amp; Vulkan Compute ICD (C / ARM64 ASM / Python 3)</span> — <span class="exp-org">github.com/fatakarim/vroot</span></div>
+          <div><span class="exp-title">vroot v4.4.1 — Rootless ARM64 OCI Engine &amp; Vulkan Compute ICD (C / ARM64 ASM / Python 3)</span> — <span class="exp-org">github.com/fatakarim/vroot</span></div>
         </div>
         <ul class="bullets">
-          <li>Built a rootless ARM64 Linux OCI container engine for non-root Android &amp; Linux featuring Zero-SIGSYS <code>svc #0</code> binary rewriting (<code>7.79 &micro;s</code> pinned <code>newfstatat</code>, <code>1.13&times;</code> native), an out-of-process <code>SECCOMP_RET_USER_NOTIF</code> <code>--sandbox</code> (<code>AUDIT_ARCH_AARCH64</code> guard, 62 hard-denied syscalls, <code>O_NOFOLLOW</code> + <code>ADDFD</code>, loopback isolation, <code>--read-only</code>, <code>--pids-limit</code>, hardened OCI/checkpoint extraction), Mini-CRIU v5 + <code>18 KB</code> C <code>vwake</code> Scale-to-Zero proxy (<code>564 kB</code> idle private anon, <code>79.3 ms</code> warm OpenAI <code>/v1/completions</code>), and a <code>57 KB</code> zero-libc (<code>0 DT_NEEDED</code>, <code>0 U</code>) Compute-Only Vulkan ICD (per-container token + VRAM quota, <code>DMA-BUF</code> zero-copy at <code>4.0 GFLOP/s</code> Adreno Turnip &amp; <code>7.25 GFLOP/s</code> proprietary ARM Mali-G57 Vulkan 1.3).</li>
+          <li>Built a rootless ARM64 Linux OCI container engine for non-root Android &amp; Linux featuring Zero-SIGSYS <code>svc #0</code> binary rewriting (<code>7.79 &micro;s</code> pinned <code>newfstatat</code>, <code>1.13&times;</code> native, <code>49.3&times;</code> faster than PRoot), out-of-process <code>--sandbox</code> / <code>--sandbox-strict</code> (<code>USER_NOTIF</code> on 5.9+ &amp; <code>ptrace</code> on 4.14–5.8, 83 hard-denied + 33 mediated + 139 strict-allowlist syscalls, <code>O_NOFOLLOW</code> + <code>ADDFD</code>, loopback isolation, <code>--read-only</code>, <code>--pids-limit</code>, <code>--no-net</code>), Userspace OverlayFS + <code>vmeta v3</code>, Mini-CRIU v7 (HMAC-SHA256 <code>.vckpt</code>, <code>vtid</code>/<code>MTREE</code>) + <code>18 KB</code> C <code>vwake</code> proxy (<code>~560 kB</code> idle private anon, <code>164 ms</code> <code>--sandbox</code> wake), and a <code>57 KB</code> zero-libc (<code>0 DT_NEEDED</code>, <code>0 U</code>) Compute-Only Vulkan ICD (<code>DMA-BUF</code> zero-copy at <code>7.25 GFLOP/s</code> Mali-G57 MC2 Linux <code>6.12.58</code> &amp; Adreno 610 Turnip).</li>
         </ul>
       </div>
 
@@ -205,7 +205,7 @@
           <div><span class="exp-title">Fata Recon &amp; AppSec Audit Suite v3.0 (Python 3)</span> — <span class="exp-org">github.com/fatakarim/fata-termux-toolkit</span></div>
         </div>
         <ul class="bullets">
-          <li>Zero-dependency Python 3 CLI backed by 5 <code>unittest</code> regression tests: audits HTTP Security Headers (CSP, HSTS, XFO), inspects CORS reflection &amp; cookie flags, aggregates passive subdomain OSINT across AlienVault OTX, HackerTarget, and <code>crt.sh</code>, and performs authorized boundary fuzzing (<code>--confirm-authorized</code>) with Markdown remediation reports.</li>
+          <li>Zero-dependency Python 3 CLI &amp; Composite GitHub Action (<code>action.yml</code>) backed by 10 automated CI tests (6 Python <code>unittest</code> + 4 Node.js <code>SOLVER-01..08</code> blueprint tests): audits HTTP Security Headers (CSP, HSTS, XFO), inspects CORS reflection &amp; cookie flags, aggregates passive subdomain OSINT across AlienVault OTX, HackerTarget, and <code>crt.sh</code>, and performs authorized boundary fuzzing (<code>--confirm-authorized</code>) with JSON/Markdown CI reports.</li>
         </ul>
       </div>
 
@@ -214,7 +214,7 @@
           <div><span class="exp-title">Sandboxed Model Context Protocol (MCP) Device &amp; Browser Bridge (Node.js)</span> — <span class="exp-org">github.com/fatakarim/android-browser-mcp</span></div>
         </div>
         <ul class="bullets">
-          <li>Node.js JSON-RPC <code>stdio</code> MCP server exposing 44 structured automation tools for physical Android hardware (via ADB XML Accessibility Tree parsing) and headless Chromium (via Chrome DevTools Protocol) with parameterized <code>execFile</code> and <code>PACKAGE_REGEX</code> guardrails.</li>
+          <li>Node.js JSON-RPC <code>stdio</code> MCP server exposing 44 structured automation tools for physical Android hardware (via ADB XML Accessibility Tree parsing) and headless Chromium (via Chrome DevTools Protocol) with parameterized <code>execFile</code>, <code>PACKAGE_REGEX</code> allowlists, read-only shell prefix allowlist, and 5 automated CI guardrail tests.</li>
         </ul>
       </div>
 
@@ -223,7 +223,7 @@
           <div><span class="exp-title">JARVIS — Personal WhatsApp AI Triage Prototype (Node.js)</span> — <span class="exp-org">github.com/fatakarim/jarvis-whatsapp-ai</span></div>
         </div>
         <ul class="bullets">
-          <li>Personal Baileys WebSocket + Gemini 2.5 Flash triage prototype featuring deterministic 2,000ms typing presence simulation, unit-tested <code>@g.us</code> group broadcast filtering (0 group LLM calls), and environment-isolated secret hygiene.</li>
+          <li>Personal Baileys WebSocket + Gemini 2.5 Flash triage prototype featuring deterministic 2,000ms typing presence simulation, unit-tested <code>@g.us</code> group broadcast filtering (3 tests, 0 group LLM calls), and environment-isolated secret hygiene.</li>
         </ul>
       </div>
     </section>
